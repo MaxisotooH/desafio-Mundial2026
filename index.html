@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería Mundial 2026</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Galería Mundial 2026</h1>
+        <p>Consulta selecciones clasificadas, filtra por nombre y confederación, y revisa sus datos en vivo desde una API pública.</p>
+        <div>
+            <label for="buscar">Buscar</label>
+            <input id="buscar" type="text" placeholder="Filtrar por país o confederación">
+        </div>
+    </header>
+    
+    <main>
+        <section class="acciones">
+            <button id="cargar" type="button">Cargar datos</button>
+            <p id="contador" aria-live="polite"></p>
+        </section>
+        <section id="galeria" aria-live="polite"></section>
+    </main>
+
+    <footer>
+        <p>Desafío Front End · Galería Mundial 2026</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

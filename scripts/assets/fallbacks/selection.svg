@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" role="img" aria-label="Selection fallback">
+  <rect width="160" height="120" rx="16" fill="#1f2937"/>
+  <path d="M18 18h124v84H18z" fill="#0f172a" stroke="#e5eefb" stroke-width="2"/>
+  <text x="80" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#e5eefb">TEAM</text>
+</svg>
